@@ -18,10 +18,16 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#C0547A"
-      }
+      },
+      "package": "com.samheart.SheRideApp"
     },
     "plugins": [
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "7da621de-b335-4f73-938d-50a9e073a3cd"
+      }
+    }
   }
 }
